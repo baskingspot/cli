@@ -32,12 +32,13 @@
 //! embedding).
 
 const std = @import("std");
+const assert = std.debug.assert;
+const Io = std.Io;
 const mem = std.mem;
 const Allocator = mem.Allocator;
 const process = std.process;
-const Io = std.Io;
 const testing = std.testing;
-const assert = std.debug.assert;
+
 pub const InitError = process.Args.Iterator.InitError;
 
 const Args = @This();

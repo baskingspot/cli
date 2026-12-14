@@ -10,9 +10,9 @@
 //! It never chooses a flag and never writes text.
 
 pub const Args = @import("Args.zig");
+pub const isOption = Args.isOption;
 pub const Option = Args.Option;
 pub const Token = Args.Token;
-pub const isOption = Args.isOption;
 pub const parse = @import("codec.zig").parse;
 
 test {

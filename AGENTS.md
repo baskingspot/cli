@@ -12,10 +12,10 @@ Zig 0.17. The flake is the tool contract, from `baskingspot/nix`: `nix develop` 
 
 ## Rules
 
-- Lint with `ziglint-0-17`, not `ziglint`: the wrapper points ziglint at the 0.17 std, so the deprecation rule fires against the API this repo targets.
+- Lint with `ziglint` from the shell's 0.17 toolchain: it reads the std that `zig env` names, so the deprecation rule fires against the API this repo targets.
 - Commit messages are one line, `area: summary`, and every commit is signed. Do not rewrite pushed history.
 - Gate commands on their exit codes, and claim only what you ran.
-- Format with `zig fmt` and lint with `ziglint`. `just fmt` and `just lint` run both.
+- Format with `ziglint fmt` and lint with `ziglint`. `just fmt` and `just lint` run both.
 - The tree is Zig 0.17 only: no version conditionals in `src/` or `build.zig`. Extra arguments for `just test` reach the runner through `Run.addPassthruArgs`.
 - This repo's GitHub settings come from `baskingspot/.github`, with `just settings`. Do not change them by hand.
 - To graduate the project, follow the `baskingspot-new-repo` skill: logos, a real README, and the audit passing.
