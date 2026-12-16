@@ -8,7 +8,7 @@ Command-line argument parsing for Zig. v0.1.0 is the first tag; the public API m
 
 ## Environment
 
-Zig 0.17. The flake is the tool contract, from `baskingspot/nix`: `nix develop` provides Zig 0.17, `ziglint`, and the base tools, and nothing comes from the system PATH. The justfile is the command interface: `just test`, `just lint`, `just ci`. CI runs `just ci`. Run `just fmt` before you commit.
+Zig 0.17. The flake is the tool contract, from `baskingspot/nix`: direnv loads the dev shell from `.envrc`, which provides Zig 0.17, `ziglint`, and the base tools, and nothing comes from the system PATH. The shell is already in it, so run commands directly. For another directory's dev shell, use `direnv exec <dir> <command>`. The justfile is the command interface: `just test`, `just lint`, `just ci`. CI runs `just ci`. Run `just fmt` before you commit.
 
 ## Rules
 

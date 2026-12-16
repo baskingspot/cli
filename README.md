@@ -69,7 +69,7 @@ exe.root_module.addImport("cli", cli.module("cli"));
 just ci
 ```
 
-`nix develop` provides the toolchain. `just` lists the recipes, and `just ci` runs what CI runs.
+Direnv loads the dev shell. `just` lists the recipes, and `just ci` runs what CI runs.
 
 ## License
 
