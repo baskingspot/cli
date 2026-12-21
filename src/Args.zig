@@ -121,7 +121,7 @@ pub fn initAllocator(raw: process.Args, gpa: Allocator) InitError!Args {
 /// `program_name` starts empty.
 pub fn fromSlice(tokens: []const []const u8) Args {
     return .{
-        .source = .{ .slice = Slice.init(tokens) },
+        .source = .{ .slice = .init(tokens) },
         .program_name = "",
         .current = &.{},
         .pending = &.{},
